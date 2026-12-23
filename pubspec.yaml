@@ -1,0 +1,28 @@
+name: denial_sidebar
+version: 0.0.0
+description: A workspace sidebar for notifications, media and system controls.
+publish_to: none
+environment:
+  sdk: '>=3.14.0 <3.15.0'
+dependencies:
+  material_ui: ^1.14.0
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.3.2
+  denial_sdk: '0.0.0'
+  denial_flutter_sdk: '0.0.0'
+  dbus: ^0.7.14
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+denial_plugin:
+  schema: 1
+  name: Sidebar
+  provides:
+    - contract: package:denial_flutter_sdk/surfaces.dart#ShellSurface
+    - contract: package:denial_flutter_sdk/actions.dart#ShellAction
+    - contract: package:denial_flutter_sdk/plugin_settings.dart#ShellSettingsPage
+
+flutter:
+  uses-material-design: true
