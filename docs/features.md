@@ -194,7 +194,8 @@ Lyrics are **off at first** and only work with the Spotify application. The side
 says what is sent before you turn them on. See [Privacy](privacy.md#lyrics).
 
 - With a time for each word, the sung word grows and glows.
-- With a time for each line, the lines follow the music.
+- With a time for each line only, the lines follow the music and the time of each word is
+  estimated from its length, so the highlight is close to the voice but not exact.
 - Without times, the text is shown with "Not synced. Scroll to read."
 - Scroll to read ahead. After 4 seconds, or with **Follow lyrics**, the view follows the
   music again.

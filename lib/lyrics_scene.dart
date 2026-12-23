@@ -46,6 +46,31 @@ Instant _at(Duration time) => time.inMicroseconds / 1000;
 double _progress(Instant now, Instant from, double length) =>
     length <= 0 ? (now >= from ? 1 : 0) : ((now - from) / length).clamp(0, 1);
 
+/// The slowest a letter is taken to be sung, so that the words of a verse
+/// followed by a long silence do not crawl across it.
+const _perLetter = 120;
+
+/// Word times for a verse that has only its own: the time until [until] is
+/// shared among the words by their length. An estimate, and empty when there is
+/// no time to share. Only the screen uses it; [LyricLine.words] stays as the
+/// source wrote it.
+List<LyricWord> estimateWords(LyricLine line, Duration? until) {
+  final texts = line.text
+      .split(RegExp(r'\s+'))
+      .where((word) => word.isNotEmpty)
+      .toList();
+  final letters = texts.fold(0, (sum, word) => sum + word.length + 1);
+  var span = Duration(milliseconds: letters * _perLetter);
+  if (until != null && until - line.time < span) span = until - line.time;
+  if (texts.isEmpty || span <= Duration.zero) return const [];
+  var before = 0;
+  Duration after(int count) => line.time + span * (count / letters);
+  return [
+    for (final word in texts)
+      LyricWord(word, after(before), after(before += word.length + 1)),
+  ];
+}
+
 /// How lit and how grown a sung word is, both from 0 to 1.
 ({double lit, double growth}) wordAt(Instant now, Instant start, Instant end) {
   final wave = _Wave(start, end);
@@ -215,7 +240,8 @@ class LyricsScene {
       add(_pause(0, _at(lines.first.time), top));
     }
     for (final (i, line) in lines.indexed) {
-      add(_verse(line, top));
+      final next = i + 1 < lines.length ? lines[i + 1].time : null;
+      add(_verse(line, line.end ?? next, top));
       final end = line.end;
       if (end != null &&
           i + 1 < lines.length &&
@@ -251,10 +277,13 @@ class LyricsScene {
     );
   }
 
-  SceneItem _verse(LyricLine line, double top) {
-    final byWord = line.words.isNotEmpty;
-    final words = byWord
+  SceneItem _verse(LyricLine line, Duration? until, double top) {
+    final timed = line.words.isNotEmpty
         ? line.words
+        : estimateWords(line, until);
+    final byWord = timed.isNotEmpty;
+    final words = byWord
+        ? timed
         : [
             for (final word in line.text.split(RegExp(r'\s+')))
               if (word.isNotEmpty) LyricWord(word, line.time, line.time),

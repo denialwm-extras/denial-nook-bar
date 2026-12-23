@@ -120,12 +120,9 @@ void main() {
       await t.pump();
       await t.pump();
       await t.pump(const Duration(milliseconds: 300));
-      expect(paint(t).scene.items.last.byWord, false);
+      // A verse with only its own time gets estimated word times.
+      expect(paint(t).scene.items.last.byWord, true);
       expect(paint(t).scene.items.last.line!.words, isEmpty);
-      expect(
-        paint(t).visible(128).any((v) => !v.item.byWord && v.glow > 0),
-        true,
-      );
       report(0); // repeat, then another track
       await t.pump();
       await t.pump();
