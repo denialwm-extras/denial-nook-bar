@@ -13,7 +13,7 @@ edge of the screen and holds, on one page:
 - a calendar, tasks and timers;
 - screenshots and screen recording.
 
-Made for Denial v0.7.7.
+Made for Denial 
 
 **One plugin, two names.** Denial Nook Bar is the public name. The plugin's package and
 ID is `denial_sidebar`, and Denial shows it as **Sidebar**, as in Settings → Sidebar and
