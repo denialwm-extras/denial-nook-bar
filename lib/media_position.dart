@@ -7,8 +7,14 @@ import 'dart:async';
 import 'package:denial_flutter_sdk/models.dart';
 import 'package:flutter/foundation.dart';
 
+import 'player_choice.dart';
+
 /// A seek to the exact end makes players skip or repeat the track.
 const seekEndGuard = Duration(seconds: 1);
+
+/// Spotify has closed itself when asked for the very start, so it is sent here
+/// instead.
+const spotifyStartGuard = Duration(seconds: 1);
 
 /// How long a released position waits for the player before it lets go.
 const seekSettle = Duration(seconds: 1);
@@ -84,6 +90,11 @@ class SeekHold extends ChangeNotifier {
       return null;
     }
     _target = seekTarget(playback.length, _held!);
+    if (isSpotify(playback) &&
+        _target < spotifyStartGuard &&
+        playback.length > spotifyStartGuard + seekEndGuard) {
+      _target = spotifyStartGuard;
+    }
     _observedAt = playback.observedAt;
     _phase = _Phase.settling;
     _settle = Timer(seekSettle, cancel);
