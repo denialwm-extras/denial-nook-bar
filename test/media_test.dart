@@ -837,6 +837,27 @@ void main() {
       await d.hide();
     });
 
+    testWidgets('Reads the position again after every seek', (t) async {
+      final d = Desk(t);
+      final s = player(service: spotify, position: const Duration(seconds: 50));
+      d.report(s);
+      d.c.read(playerList.notifier).update([s]);
+      await d.show();
+      d.commands.sent.clear();
+      // Spotify announces the first jump to a place, but not a repeat of it.
+      for (var i = 0; i < 2; i++) {
+        await (await d.drag(0.5, [0.0])).up();
+        await t.pump(const Duration(milliseconds: 500));
+      }
+      expect(d.commands.sent, [
+        'seek 1000',
+        'choose $spotify',
+        'seek 1000',
+        'choose $spotify',
+      ]);
+      await d.hide();
+    });
+
     testWidgets('A player this plugin did not choose is never pinned', (
       t,
     ) async {

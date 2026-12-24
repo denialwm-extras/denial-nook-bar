@@ -168,7 +168,7 @@ class PlayerModel extends Signal {
   }
 
   /// The host carries the old position into a new track, and hears of a repeat
-  /// only from players that announce it. Choosing the chosen player again makes
+  /// or a seek only from players that announce it. Choosing the chosen player again makes
   /// it read the position and changes nothing else. A player this plugin did
   /// not choose is left alone: that would pin it.
   void _readAgain() {
@@ -214,7 +214,11 @@ class PlayerModel extends Signal {
       final media? => hold.release(media),
       null => null,
     };
-    if (target != null) perform((commands) => commands.seek(target));
+    if (target == null) return;
+    perform((commands) => commands.seek(target));
+    // Spotify moves but stays silent when asked for the same place twice, such
+    // as the start of a track, so the position is not left to its report.
+    _readAgain();
   }
 
   void seekTo(double fraction) {
