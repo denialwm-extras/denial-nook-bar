@@ -20,12 +20,11 @@ ID is `denial_sidebar`, and Denial shows it as **Sidebar**, as in Settings → S
 Sidebar preferences. Use `denial_sidebar` in commands, shortcuts and settings.
 
 <p align="center">
-  <img src="docs/screenshots/controls.png" width="45%" alt="Brightness, volume and microphone sliders, and the quick buttons">
-  <img src="docs/screenshots/notifications.png" width="45%" alt="The notifications card with nothing in it">
-  <img src="docs/screenshots/settings.png" width="70%" alt="The Sidebar settings page: left edge, fullscreen, online lyrics, transparency and blur">
+  <img src="docs/screenshots/first-page.png" width="38%" alt="The first page of the sidebar: banner, sliders, quick buttons, notifications, player and date">
+  <img src="docs/screenshots/settings.png" width="58%" alt="The Sidebar settings page: left edge, fullscreen, online lyrics, transparency and blur">
 </p>
 
-Real captures: two parts of the sidebar, and its settings page in
+Real captures: the first page of the sidebar, and its settings page in
 [Denial Desktop Settings](https://github.com/denialwm-extras/denial_desktop_settings).
 
 ## Contents
