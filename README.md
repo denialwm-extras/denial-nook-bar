@@ -20,18 +20,12 @@ ID is `denial_sidebar`, and Denial shows it as **Sidebar**, as in Settings → S
 Sidebar preferences. Use `denial_sidebar` in commands, shortcuts and settings.
 
 <p align="center">
-  <img src="test/goldens/first-page-dark-960.png" width="32%" alt="The first page of the sidebar in dark mode: banner, sliders, quick buttons, notifications, player and date">
-  <img src="test/goldens/first-page-light-banner.png" width="32%" alt="The banner picker in light mode, with the Pictures, Wallpapers and Videos tabs and the Choose folder button">
-  <img src="test/goldens/recording/tab-dark.png" width="32%" alt="The Recording tab of the Capture page, with folder, display, audio sources and capture area">
-</p>
-
-These pictures are made by the tests, with invented names and content.
-
-<p align="center">
+  <img src="docs/screenshots/controls.png" width="45%" alt="Brightness, volume and microphone sliders, and the quick buttons">
+  <img src="docs/screenshots/notifications.png" width="45%" alt="The notifications card with nothing in it">
   <img src="docs/screenshots/settings.png" width="70%" alt="The Sidebar settings page: left edge, fullscreen, online lyrics, transparency and blur">
 </p>
 
-This one is a real capture of the settings page in
+Real captures: two parts of the sidebar, and its settings page in
 [Denial Desktop Settings](https://github.com/denialwm-extras/denial_desktop_settings).
 
 ## Contents

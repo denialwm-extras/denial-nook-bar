@@ -68,8 +68,6 @@ icon are shown.
 
 ## Banner
 
-<img src="../test/goldens/first-page-light-banner.png" width="360" alt="The banner picker">
-
 Click the banner, or **Change** in Sidebar preferences. Nothing is saved before the
 last button.
 
@@ -131,6 +129,8 @@ unavailable.
 
 ## Quick buttons
 
+<img src="screenshots/controls.png" width="360" alt="The sliders and the quick buttons">
+
 | Button | Press | Arrow or right click |
 | --- | --- | --- |
 | Wi-Fi or Ethernet | Turns Wi-Fi on or off | [Connections](#connections), Network |
@@ -166,6 +166,8 @@ Below the buttons is the **Hide in fullscreen** switch.
 
 ## Notifications
 
+<img src="screenshots/notifications.png" width="360" alt="The notifications card with nothing in it">
+
 They are Denial's own notifications, grouped by app.
 
 - Drag one sideways, or focus it and press Delete, to dismiss it.
@@ -188,8 +190,6 @@ Denial's own media controls follow it.
 
 ## Lyrics
 
-<img src="../test/goldens/lyrics-960-dark-text1.0.png" width="360" alt="Lyrics that follow the music, with the sung word larger and glowing. The lyrics are invented for the test">
-
 Lyrics are **off at first** and only work with the Spotify application. The sidebar
 says what is sent before you turn them on. See [Privacy](privacy.md#lyrics).
 
@@ -206,8 +206,6 @@ Lyrics come from [LRCLIB](https://lrclib.net). Which songs it has, and how well 
 timed, is not up to the sidebar.
 
 ## Calendar, tasks and timer
-
-<img src="../test/goldens/page-footer-calendar.png" width="360" alt="The bottom card open at the calendar">
 
 The last card shows the date and how many tasks are open. Its arrow opens three tabs:
 
@@ -239,8 +237,6 @@ Needs `grim`, and `slurp` for a region.
 
 ## Screen recording
 
-<img src="../test/goldens/recording/tab-dark.png" width="360" alt="The Recording tab of the Capture page">
-
 Needs `gpu-screen-recorder`, and `slurp` for a region.
 
 Choose **Record** in the capture options and press the camera. Capture settings,
@@ -263,8 +259,6 @@ Choose **Record** in the capture options and press the camera. Capture settings,
 
 ### The control
 
-<img src="../test/goldens/recording/chip-dark-1280.png" width="720" alt="The recording control with the time and Stop, beside the open sidebar">
-
 A small control with the time and **Stop** stays on the monitor. Drag it to move it and
 drag an edge to resize it; its place is kept for each monitor. Recording does not start
 if the control cannot be shown.
@@ -282,8 +276,6 @@ for a confirmation, it is shown here: open apps will close and unsaved work may 
 An action that the system does not offer is disabled, with the reason below.
 
 ## Sidebar preferences
-
-<img src="../test/goldens/first-page-dark-preferences.png" width="360" alt="Sidebar preferences">
 
 Every change applies and is saved at once.
 
