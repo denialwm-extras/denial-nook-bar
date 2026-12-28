@@ -10,7 +10,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'controls.dart';
 
-const sidebarToggleAction = 'denial_sidebar.toggle';
+const sidebarToggleAction = 'licorice_nook_bar.toggle';
 const shortcutCandidates = ['Super+S', 'Super+D', 'Super+B', 'Super+Shift+B'];
 
 DenialShortcutBinding _binding(String shortcut) => DenialShortcutBinding(

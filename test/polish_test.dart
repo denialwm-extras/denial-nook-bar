@@ -6,12 +6,12 @@ import 'dart:ui' as ui;
 
 import 'package:denial_flutter_sdk/settings.dart';
 import 'package:denial_flutter_sdk/theme.dart';
-import 'package:denial_sidebar/cable.dart';
-import 'package:denial_sidebar/controls.dart';
-import 'package:denial_sidebar/header.dart';
-import 'package:denial_sidebar/look.dart';
-import 'package:denial_sidebar/options.dart';
-import 'package:denial_sidebar/panel.dart';
+import 'package:licorice_nook_bar/cable.dart';
+import 'package:licorice_nook_bar/controls.dart';
+import 'package:licorice_nook_bar/header.dart';
+import 'package:licorice_nook_bar/look.dart';
+import 'package:licorice_nook_bar/options.dart';
+import 'package:licorice_nook_bar/panel.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';

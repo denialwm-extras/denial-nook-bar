@@ -12,7 +12,7 @@ import 'package:denial_flutter_sdk/settings.dart';
 /// plugin has never touched it. Written once, never replaced or cleared, so a
 /// restart or a user who turns the hover back on is never overridden.
 const dashboardHoverOriginal = TextOption(
-  'denial_sidebar.dashboardHoverOriginal',
+  'licorice_nook_bar.dashboardHoverOriginal',
 );
 
 bool dashboardHoverEnabled(ShellSettings settings) =>

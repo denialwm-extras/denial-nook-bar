@@ -6,8 +6,8 @@ import 'dart:io';
 
 import 'package:denial_flutter_sdk/environment.dart';
 import 'package:denial_flutter_sdk/settings.dart';
-import 'package:denial_sidebar/denial_profile.dart';
-import 'package:denial_sidebar/denial_sidebar.dart';
+import 'package:licorice_nook_bar/denial_profile.dart';
+import 'package:licorice_nook_bar/licorice_nook_bar.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

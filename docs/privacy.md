@@ -1,4 +1,4 @@
-# Privacy and network of Denial Nook Bar
+# Privacy and network of Nook Bar for Denial
 
 [Back to the README](../README.md)
 
@@ -20,8 +20,8 @@ plays Spotify, or any other player, nothing is asked.
 | `lrclib.net/api/search`, only if the first has no time for each word | Title and artist |
 
 - Like any web request, it also shows your IP address to the service.
-- The request names the program: `DenialSidebar/0.0.0`, with the address
-  `github.com/denialwm-extras/denial_sidebar`, an earlier name of this repository. It has nothing that identifies you.
+- The request names the program: `LicoriceNookBar/0.0.0`, with the address
+  `github.com/licorice-plugins/licorice_nook_bar`, an earlier name of this repository. It has nothing that identifies you.
 - Requests are made only while the sidebar is open.
 - The answers of the last 20 songs are kept in memory, and are never written to disk.
 - When the service asks to wait, the sidebar waits.
@@ -62,9 +62,9 @@ system do is not up to the sidebar.
 ## Files it writes
 
 - its options, through Denial;
-- a still frame of a video banner, in `~/.cache/denial/denial_sidebar/banner/`;
+- a still frame of a video banner, in `~/.cache/denial/licorice_nook_bar/banner/`;
 - your screenshots and recordings. While a screenshot is being made, there is a hidden
-  file `.denial-sidebar-….part` in the same folder.
+  file `.licorice-nook-bar-….part` in the same folder.
 
 ## Programs it runs
 

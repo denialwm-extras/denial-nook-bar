@@ -6,9 +6,9 @@ library;
 import 'dart:async';
 import 'dart:io';
 
-import 'package:denial_sidebar/capture_files.dart';
-import 'package:denial_sidebar/recorder.dart';
-import 'package:denial_sidebar/recording_controller.dart' show startProblem;
+import 'package:licorice_nook_bar/capture_files.dart';
+import 'package:licorice_nook_bar/recorder.dart';
+import 'package:licorice_nook_bar/recording_controller.dart' show startProblem;
 import 'package:flutter_test/flutter_test.dart';
 
 import 'fakes.dart';

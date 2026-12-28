@@ -5,12 +5,12 @@ library;
 import 'dart:async';
 import 'dart:io';
 
-import 'package:denial_sidebar/capture_controller.dart';
-import 'package:denial_sidebar/capture_files.dart';
-import 'package:denial_sidebar/options.dart';
-import 'package:denial_sidebar/recorder.dart';
-import 'package:denial_sidebar/recording_controller.dart';
-import 'package:denial_sidebar/state.dart';
+import 'package:licorice_nook_bar/capture_controller.dart';
+import 'package:licorice_nook_bar/capture_files.dart';
+import 'package:licorice_nook_bar/options.dart';
+import 'package:licorice_nook_bar/recorder.dart';
+import 'package:licorice_nook_bar/recording_controller.dart';
+import 'package:licorice_nook_bar/state.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'capture_test.dart' as t;

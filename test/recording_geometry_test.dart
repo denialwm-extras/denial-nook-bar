@@ -2,7 +2,7 @@
 import 'dart:convert';
 import 'dart:ui';
 
-import 'package:denial_sidebar/recording_geometry.dart';
+import 'package:licorice_nook_bar/recording_geometry.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-only
 // Every song here is invented.
-import 'package:denial_sidebar/lyrics.dart';
+import 'package:licorice_nook_bar/lyrics.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Duration ms(int value) => Duration(milliseconds: value);

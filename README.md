@@ -1,7 +1,7 @@
-# Denial Nook Bar
+# Nook Bar for Denial
 
 A sidebar for the [Denial](https://github.com/denialwm/denial) desktop, from
-[denialwm-extras](https://github.com/denialwm-extras). It slides in from the left
+[Licorice Plugins](https://github.com/licorice-plugins). It slides in from the left
 edge of the screen and holds, on one page:
 
 - your banner, photo and name, with buttons for captures, settings and power;
@@ -13,19 +13,16 @@ edge of the screen and holds, on one page:
 - a calendar, tasks and timers;
 - screenshots and screen recording.
 
-Made for Denial 
-
-**One plugin, two names.** Denial Nook Bar is the public name. The plugin's package and
-ID is `denial_sidebar`, and Denial shows it as **Sidebar**, as in Settings → Sidebar and
-Sidebar preferences. Use `denial_sidebar` in commands, shortcuts and settings.
+The plugin's package and ID is `licorice_nook_bar`. Use it in commands, shortcuts and
+settings.
 
 <p align="center">
   <img src="docs/screenshots/first-page.png" width="38%" alt="The first page of the sidebar: banner, sliders, quick buttons, notifications, player and date">
-  <img src="docs/screenshots/settings.png" width="58%" alt="The Sidebar settings page: left edge, fullscreen, online lyrics, transparency and blur">
+  <img src="docs/screenshots/settings.png" width="58%" alt="The settings page of the plugin: left edge, fullscreen, online lyrics, transparency and blur">
 </p>
 
 Real captures: the first page of the sidebar, and its settings page in
-[Denial Desktop Settings](https://github.com/denialwm-extras/denial_desktop_settings).
+[Desktop Settings for Denial](https://github.com/licorice-plugins/licorice_desktop_settings).
 
 ## Contents
 
@@ -79,10 +76,21 @@ Some parts also use services of the system:
 With Denial running, paste this line in a terminal:
 
 ```sh
-denial-plugins add https://github.com/denialwm-extras/denial-nook-bar.git && denial-plugins apply
+denial-plugins add https://github.com/licorice-plugins/licorice_nook_bar.git && denial-plugins apply
 ```
 
 `apply` builds all the plugins you selected and switches the desktop to them.
+
+### If you had it as `denial_sidebar`
+
+The package was renamed, so Denial sees a new plugin. Swap the two in one go;
+your settings and shortcuts are kept, and [this stays behind](docs/configuration.md#what-stays-after-removal):
+
+```sh
+denial-plugins remove denial_sidebar && denial-plugins add https://github.com/licorice-plugins/licorice_nook_bar.git && denial-plugins apply
+```
+
+### First use
 
 To open the sidebar, rest the mouse on the left edge for a moment, or swipe in from
 it with a finger. Escape or a click outside closes it.
@@ -123,7 +131,7 @@ Settings are kept.
 | Command | What it does |
 | --- | --- |
 | `denial-plugins undo` | Goes back to the plugins that ran before |
-| `denial-plugins remove denial_sidebar && denial-plugins apply` | Removes only this plugin |
+| `denial-plugins remove licorice_nook_bar && denial-plugins apply` | Removes only this plugin |
 
 Your settings, screenshots and recordings stay. If `tool/install.sh` installed
 `screen-record`, it stays too, as `/usr/bin/screen-record`. See
@@ -132,8 +140,8 @@ Your settings, screenshots and recordings stay. If `tool/install.sh` installed
 ## Use
 
 - **Shortcut.** There is none at first. Sidebar preferences suggests a free one and
-  saves it only when you press Add. The actions are `denial_sidebar.toggle`,
-  `denial_sidebar.open` and `denial_sidebar.close`.
+  saves it only when you press Add. The actions are `licorice_nook_bar.toggle`,
+  `licorice_nook_bar.open` and `licorice_nook_bar.close`.
 - **The icons beside your name** take a screenshot, choose what to capture, open
   Capture settings, Sidebar preferences, Denial Settings and the power controls.
 - **Sliders.** Drag, scroll, or use the arrow keys, Page Up, Page Down, Home and End.
@@ -148,7 +156,8 @@ Your settings, screenshots and recordings stay. If `tool/install.sh` installed
   round arrow, **Use default folder**, returns to the usual one.
 - **Look.** Sidebar preferences has transparency and blur. Colors come from Denial's
   theme.
-- **Name and photo** come from your Denial profile. Settings → Sidebar can replace them.
+- **Name and photo** come from your Denial profile. Settings → Nook Bar for Denial can
+  replace them.
 - **Fullscreen.** Hide in fullscreen keeps the sidebar away while any window, on any
   monitor, is fullscreen.
 
@@ -234,6 +243,12 @@ has the steps in full and a map of the code.
 
 Found a problem? Open an issue in this repository. Leave out private things that a
 screenshot or log may show, such as network names and notifications.
+
+## Trademarks
+
+Licorice Plugins is not affiliated with the Denial project. Denial™ and the
+Denial logo are trademarks of Doctor Logix. See the
+[trademark policy](https://github.com/denialwm/denial/blob/main/TRADEMARKS.md).
 
 ## License
 

@@ -17,7 +17,7 @@ import 'options.dart';
 import 'smooth.dart';
 
 const dashboardOfferDismissed = SwitchOption(
-  'denial_sidebar.dashboardOfferDismissed',
+  'licorice_nook_bar.dashboardOfferDismissed',
 );
 
 const _text = 'The Denial dashboard opens from this edge too.';

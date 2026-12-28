@@ -482,8 +482,8 @@ class BannerActivity extends InheritedWidget {
   bool updateShouldNotify(BannerActivity old) => active != old.active;
 }
 
-Directory _frames(String cacheHome) =>
-    Directory('$cacheHome/denial/denial_sidebar/banner');
+Directory _frames(String cacheHome, [String name = 'licorice_nook_bar']) =>
+    Directory('$cacheHome/denial/$name/banner');
 
 Future<String> saveBannerFrame(String cacheHome, ui.Image image) async {
   final data = await image.toByteData(format: ui.ImageByteFormat.png);
@@ -502,15 +502,20 @@ Future<String> saveBannerFrame(String cacheHome, ui.Image image) async {
 /// Deletes the frames this plugin saved, except [keep]. Other files in that
 /// folder are never touched.
 Future<void> removeBannerFrames(String cacheHome, {String keep = ''}) async {
-  try {
-    await for (final file in _frames(cacheHome).list(followLinks: false)) {
-      if (file is File &&
-          file.path != keep &&
-          RegExp(r'/frame-\d+\.png$').hasMatch(file.path)) {
-        await file.delete();
+  // The second is from before Licorice Plugins. A banner chosen then still
+  // uses the frame there.
+  for (final name in const ['licorice_nook_bar', 'denial_sidebar']) {
+    try {
+      final files = _frames(cacheHome, name).list(followLinks: false);
+      await for (final file in files) {
+        if (file is File &&
+            file.path != keep &&
+            RegExp(r'/frame-\d+\.png$').hasMatch(file.path)) {
+          await file.delete();
+        }
       }
+    } on FileSystemException {
+      // There is none, or it goes with the next change.
     }
-  } on FileSystemException {
-    // There is none, or it goes with the next change.
   }
 }

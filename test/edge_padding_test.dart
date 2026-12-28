@@ -6,8 +6,8 @@ import 'dart:ui' show PointerDeviceKind;
 
 import 'package:denial_flutter_sdk/models.dart';
 import 'package:denial_flutter_sdk/surfaces.dart';
-import 'package:denial_sidebar/denial_sidebar.dart';
-import 'package:denial_sidebar/panel_area.dart';
+import 'package:licorice_nook_bar/licorice_nook_bar.dart';
+import 'package:licorice_nook_bar/panel_area.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 

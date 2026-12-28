@@ -1,4 +1,4 @@
-name: denial_sidebar
+name: licorice_nook_bar
 version: 0.0.0
 description: A workspace sidebar for notifications, media and system controls.
 publish_to: none
@@ -18,7 +18,7 @@ dev_dependencies:
   flutter_lints: ^6.0.0
 denial_plugin:
   schema: 1
-  name: Sidebar
+  name: Nook Bar for Denial
   provides:
     - contract: package:denial_flutter_sdk/surfaces.dart#ShellSurface
     - contract: package:denial_flutter_sdk/actions.dart#ShellAction

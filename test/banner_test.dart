@@ -6,14 +6,14 @@ import 'dart:io';
 import 'dart:ui' as ui;
 
 import 'package:denial_flutter_sdk/applications.dart';
-import 'package:denial_sidebar/banner.dart';
-import 'package:denial_sidebar/banner_fit.dart';
-import 'package:denial_sidebar/banner_media.dart';
-import 'package:denial_sidebar/banner_picker.dart';
-import 'package:denial_sidebar/banner_video.dart';
-import 'package:denial_sidebar/controls.dart';
-import 'package:denial_sidebar/denial_sidebar.dart';
-import 'package:denial_sidebar/smooth.dart';
+import 'package:licorice_nook_bar/banner.dart';
+import 'package:licorice_nook_bar/banner_fit.dart';
+import 'package:licorice_nook_bar/banner_media.dart';
+import 'package:licorice_nook_bar/banner_picker.dart';
+import 'package:licorice_nook_bar/banner_video.dart';
+import 'package:licorice_nook_bar/controls.dart';
+import 'package:licorice_nook_bar/licorice_nook_bar.dart';
+import 'package:licorice_nook_bar/smooth.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -114,7 +114,7 @@ void main() {
 
   RuntimePaths paths() => RuntimePaths(environment: {'HOME': home.path});
   Directory frames() =>
-      Directory('${home.path}/.cache/denial/denial_sidebar/banner');
+      Directory('${home.path}/.cache/denial/licorice_nook_bar/banner');
   List<String> savedFrames() => frames().existsSync()
       ? [for (final f in frames().listSync()) f.path]
       : const [];

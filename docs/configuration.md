@@ -1,4 +1,4 @@
-# Configuration of Denial Nook Bar
+# Configuration of Nook Bar for Denial
 
 [Back to the README](../README.md)
 
@@ -6,11 +6,11 @@ Settings are in three places:
 
 - **Sidebar preferences**, the sliders icon beside your name;
 - **Capture settings**, the camera with a gear;
-- **Settings → Sidebar**, in Denial Settings.
+- **Settings → Nook Bar for Denial**, in Denial Settings.
 
 ## All settings
 
-These are plugin options of Denial. All names start with `denial_sidebar.`, the ID of the
+These are plugin options of Denial. All names start with `licorice_nook_bar.`, the ID of the
 plugin.
 
 ### Look and profile
@@ -72,7 +72,7 @@ different if you set `XDG_CONFIG_HOME` or `XDG_CACHE_HOME`.
 | --- | --- |
 | All settings above, tasks included | `~/.config/denial/settings.json`, written by Denial |
 | The shortcut, if you add one | Denial's shortcuts, like any other |
-| A still frame of a video banner | `~/.cache/denial/denial_sidebar/banner/` |
+| A still frame of a video banner | `~/.cache/denial/licorice_nook_bar/banner/` |
 | Screenshots and recordings | The folders you chose |
 
 The settings hold the paths of the files and folders you chose, not copies. If you move
@@ -106,8 +106,11 @@ Reset never deletes your pictures, videos, screenshots or recordings.
 
 Removing the plugin does not delete:
 
-- the `denial_sidebar.` settings, so they are back if you install it again;
-- `~/.cache/denial/denial_sidebar`, which you can delete;
+- the `licorice_nook_bar.` settings, so they are back if you install it again;
+- `~/.cache/denial/licorice_nook_bar`, which you can delete;
+- the `denial_sidebar.` settings and `~/.cache/denial/denial_sidebar`, if you had it under
+  that name. The settings are copied to the new name. A video banner chosen then uses its
+  still frame there until you change the banner;
 - your captures;
 - a shortcut you added. Remove it in Denial Settings;
 - the dashboard edge as it is. Restore it first, or turn the hover trigger on in Denial

@@ -3,7 +3,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:denial_sidebar/lyrics.dart';
+import 'package:licorice_nook_bar/lyrics.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 class FakeTransport implements LyricsTransport {
@@ -122,7 +122,7 @@ void main() {
     addTearDown(transport.close);
     await transport.get(Uri.http('127.0.0.1:${server.port}'));
     expect(agents, [
-      'DenialSidebar/0.0.0 (https://github.com/denialwm-extras/denial_sidebar)',
+      'LicoriceNookBar/0.0.0 (https://github.com/licorice-plugins/licorice_nook_bar)',
     ]);
   });
   test('404 has no lyrics and closes transport', () async {

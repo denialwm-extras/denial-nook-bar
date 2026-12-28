@@ -104,7 +104,7 @@ class DesktopCaptureNotices implements CaptureNotices {
             interface: _name,
             name: 'Notify',
             values: [
-              const DBusString('Sidebar'),
+              const DBusString('Nook Bar for Denial'),
               const DBusUint32(0),
               DBusString(failed ? 'dialog-error' : 'camera-photo'),
               DBusString(title),

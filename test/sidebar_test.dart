@@ -4,14 +4,14 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 
-import 'package:denial_sidebar/cable.dart';
-import 'package:denial_sidebar/capture_controller.dart';
-import 'package:denial_sidebar/controls.dart';
-import 'package:denial_sidebar/denial_profile.dart';
-import 'package:denial_sidebar/denial_sidebar.dart';
-import 'package:denial_sidebar/header.dart';
-import 'package:denial_sidebar/lyrics.dart';
-import 'package:denial_sidebar/recording_controller.dart';
+import 'package:licorice_nook_bar/cable.dart';
+import 'package:licorice_nook_bar/capture_controller.dart';
+import 'package:licorice_nook_bar/controls.dart';
+import 'package:licorice_nook_bar/denial_profile.dart';
+import 'package:licorice_nook_bar/licorice_nook_bar.dart';
+import 'package:licorice_nook_bar/header.dart';
+import 'package:licorice_nook_bar/lyrics.dart';
+import 'package:licorice_nook_bar/recording_controller.dart';
 import 'package:denial_flutter_sdk/applications.dart';
 import 'package:denial_flutter_sdk/models.dart';
 import 'package:denial_flutter_sdk/services.dart';

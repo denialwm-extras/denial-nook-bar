@@ -1,6 +1,6 @@
 #!/bin/sh
 # SPDX-License-Identifier: GPL-3.0-only
-# Installs the Denial Sidebar from the folder that this script is in.
+# Installs the Nook Bar for Denial from the folder that this script is in.
 # It says what it will do and asks before it changes anything.
 set -eu
 
@@ -70,8 +70,8 @@ main() {
   esac
 
   plugin=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd -P)
-  grep -q '^name: denial_sidebar$' "$plugin/pubspec.yaml" 2>/dev/null ||
-    fail 'Run this script from inside the Denial Sidebar folder.'
+  grep -q '^name: licorice_nook_bar$' "$plugin/pubspec.yaml" 2>/dev/null ||
+    fail 'Run this script from inside the Nook Bar for Denial folder.'
   [ "$(id -u)" != 0 ] ||
     fail 'Run this as your own user. It asks for sudo only where it is needed.'
   has denial-plugins || fail 'denial-plugins was not found. Install Denial first.'
@@ -148,7 +148,7 @@ main() {
     fail 'The plugin could not be added. The desktop was not changed.'
   denial-plugins apply ||
     fail 'The selection was not applied. See denial-plugins status. To take the
-plugin out of the selection, run denial-plugins remove denial_sidebar.'
+plugin out of the selection, run denial-plugins remove licorice_nook_bar.'
   say '' 'Done. denial-plugins status shows what runs now.' \
     'To go back to the plugins that ran before, run denial-plugins undo.'
 }

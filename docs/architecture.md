@@ -1,19 +1,19 @@
-# Architecture and tests of Denial Nook Bar
+# Architecture and tests of Nook Bar for Denial
 
 [Back to the README](../README.md)
 
-The sidebar is one Dart package, `denial_sidebar`, with a Denial plugin entry point. Denial compiles it into
+The sidebar is one Dart package, `licorice_nook_bar`, with a Denial plugin entry point. Denial compiles it into
 its shell together with the other plugins you selected.
 
 ## What it provides
 
-`lib/denial_sidebar.dart` declares everything that Denial sees:
+`lib/licorice_nook_bar.dart` declares everything that Denial sees:
 
 | Contract | Provided |
 | --- | --- |
-| `ShellSurface` | `denial_sidebar.surface`, the panel; `denial_sidebar.edge`, the strip; `denial_sidebar.recording`, the recording control |
-| `ShellAction` | `denial_sidebar.toggle`, `denial_sidebar.open`, `denial_sidebar.close` |
-| `ShellSettingsPage` | Settings → Sidebar |
+| `ShellSurface` | `licorice_nook_bar.surface`, the panel; `licorice_nook_bar.edge`, the strip; `licorice_nook_bar.recording`, the recording control |
+| `ShellAction` | `licorice_nook_bar.toggle`, `licorice_nook_bar.open`, `licorice_nook_bar.close` |
+| `ShellSettingsPage` | Settings → Nook Bar for Denial |
 
 The surfaces are above windows and are hidden while the session is locked. Only the
 public `denial_sdk` and `denial_flutter_sdk` are used, without private imports.
@@ -141,7 +141,7 @@ engine.
 5. To try it in your own session, add the folder and apply:
 
    ```sh
-   denial-plugins add /path/to/denial-nook-bar && denial-plugins apply
+   denial-plugins add /path/to/licorice_nook_bar && denial-plugins apply
    ```
 
 `tool/compile_check.dart` is an entry point to compile the plugin without a shell.

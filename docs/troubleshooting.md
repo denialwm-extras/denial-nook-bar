@@ -1,4 +1,4 @@
-# Troubleshooting Denial Nook Bar
+# Troubleshooting Nook Bar for Denial
 
 [Back to the README](../README.md)
 
@@ -7,7 +7,7 @@
 | Problem | What to do |
 | --- | --- |
 | The sidebar is not there after `add` | `add` only selects it. Run `denial-plugins apply` |
-| `remove denial-nook-bar` finds nothing | That is the name of the repository. The plugin is `denial_sidebar` |
+| `remove licorice_nook_bar` finds nothing | That is the name of the repository. The plugin is `licorice_nook_bar` |
 | `apply` stops | Nothing is switched. `denial-plugins status` says why and what to do next |
 | Something is wrong after `apply` | `denial-plugins undo` goes back to the plugins that ran before |
 | The desktop does not work well | `denial-plugins off` uses the standard desktop and keeps your selection |
@@ -18,7 +18,7 @@ The sidebar is made for Denial v0.7.7. Another version may not build it.
 
 **The left edge does nothing.** Check that:
 
-- **Open from the left edge** is on, in Settings → Sidebar;
+- **Open from the left edge** is on, in Settings → Nook Bar for Denial;
 - you are in the middle half of the height, and rest there for a moment;
 - no window is fullscreen while **Hide in fullscreen** is on;
 - a launcher or dashboard is not at the same edge.
@@ -111,7 +111,7 @@ resets](configuration.md#reset).
 smoothing. The sidebar can only smooth its own.
 
 **An icon instead of my photo.** Set a photo in your Denial profile, or an **Avatar file** in
-Settings → Sidebar.
+Settings → Nook Bar for Denial.
 
 ## Reporting a problem
 

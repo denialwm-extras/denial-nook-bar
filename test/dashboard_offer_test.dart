@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 import 'package:denial_flutter_sdk/settings.dart';
-import 'package:denial_sidebar/dashboard_hover.dart';
-import 'package:denial_sidebar/dashboard_offer.dart';
+import 'package:licorice_nook_bar/dashboard_hover.dart';
+import 'package:licorice_nook_bar/dashboard_offer.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';

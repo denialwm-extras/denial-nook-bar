@@ -26,7 +26,7 @@ class Task {
   int get hashCode => Object.hash(text, done);
 }
 
-const tasksOption = TextOption('denial_sidebar.tasks');
+const tasksOption = TextOption('licorice_nook_bar.tasks');
 
 /// Leaves out what it cannot read. The file is the user's to edit.
 List<Task> parseTasks(String saved) {

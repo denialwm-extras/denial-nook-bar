@@ -3,7 +3,7 @@
 // appearance of its own, which the color scheme does not change.
 import 'package:denial_flutter_sdk/settings.dart';
 import 'package:denial_flutter_sdk/theme.dart';
-import 'package:denial_sidebar/panel.dart';
+import 'package:licorice_nook_bar/panel.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';

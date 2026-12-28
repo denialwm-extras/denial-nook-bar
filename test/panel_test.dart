@@ -3,16 +3,16 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:denial_sidebar/denial_sidebar.dart';
-import 'package:denial_sidebar/cable.dart';
-import 'package:denial_sidebar/controls.dart';
-import 'package:denial_sidebar/dashboard_hover.dart';
-import 'package:denial_sidebar/denial_profile.dart';
-import 'package:denial_sidebar/level_slider.dart';
-import 'package:denial_sidebar/lyrics.dart';
-import 'package:denial_sidebar/lyrics_view.dart';
-import 'package:denial_sidebar/media_section.dart';
-import 'package:denial_sidebar/power.dart';
+import 'package:licorice_nook_bar/licorice_nook_bar.dart';
+import 'package:licorice_nook_bar/cable.dart';
+import 'package:licorice_nook_bar/controls.dart';
+import 'package:licorice_nook_bar/dashboard_hover.dart';
+import 'package:licorice_nook_bar/denial_profile.dart';
+import 'package:licorice_nook_bar/level_slider.dart';
+import 'package:licorice_nook_bar/lyrics.dart';
+import 'package:licorice_nook_bar/lyrics_view.dart';
+import 'package:licorice_nook_bar/media_section.dart';
+import 'package:licorice_nook_bar/power.dart';
 import 'package:denial_flutter_sdk/input.dart';
 import 'package:denial_flutter_sdk/applications.dart';
 import 'package:denial_flutter_sdk/models.dart';
@@ -24,7 +24,7 @@ import 'package:denial_flutter_sdk/shell.dart';
 import 'package:denial_flutter_sdk/surfaces.dart';
 import 'package:denial_flutter_sdk/materials.dart';
 import 'package:denial_flutter_sdk/theme.dart';
-import 'package:denial_sidebar/tasks.dart';
+import 'package:licorice_nook_bar/tasks.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart' show Override;
@@ -79,10 +79,10 @@ class Shortcuts extends ShortcutConfigurationController {
           supportedInputs: const [],
           pluginActions: const [
             PluginActionDescriptor(
-              id: 'denial_sidebar.toggle',
+              id: 'licorice_nook_bar.toggle',
               label: 'Toggle sidebar',
               description: '',
-              provider: 'Sidebar',
+              provider: 'Nook Bar for Denial',
             ),
           ],
         ),

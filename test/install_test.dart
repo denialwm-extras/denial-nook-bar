@@ -12,7 +12,7 @@ const commit = 'dfbb300b6f97a89752c9b9233d4975b6eec959ec';
 
 late Directory home;
 String path(String name) => '${home.path}/$name';
-String get package => path('my plugins/denial_sidebar');
+String get package => path('my plugins/licorice_nook_bar');
 
 void script(String name, String body) {
   final file = File(path(name))..createSync(recursive: true);
@@ -235,7 +235,7 @@ echo '#!/bin/sh' > "$HOME/bin/screen-record"''');
     });
     test('it is not in the plugin', () {
       File('$package/pubspec.yaml').writeAsStringSync('name: other\n');
-      return stops('Denial Sidebar folder');
+      return stops('Nook Bar for Denial folder');
     });
   });
 
@@ -288,7 +288,7 @@ echo '#!/bin/sh' > "$HOME/bin/screen-record"''');
     fake('denial-plugins', r'[ "$1" != apply ]');
     final run = await install();
     expect(run.code, 1);
-    expect(run.err, contains('denial-plugins remove denial_sidebar'));
+    expect(run.err, contains('denial-plugins remove licorice_nook_bar'));
     expect(run.out, isNot(contains('Done.')));
   });
 

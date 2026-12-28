@@ -4,12 +4,12 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:denial_flutter_sdk/applications.dart';
-import 'package:denial_sidebar/banner.dart';
-import 'package:denial_sidebar/banner_media.dart';
-import 'package:denial_sidebar/banner_picker.dart';
-import 'package:denial_sidebar/controls.dart';
-import 'package:denial_sidebar/denial_sidebar.dart';
-import 'package:denial_sidebar/folder_portal.dart';
+import 'package:licorice_nook_bar/banner.dart';
+import 'package:licorice_nook_bar/banner_media.dart';
+import 'package:licorice_nook_bar/banner_picker.dart';
+import 'package:licorice_nook_bar/controls.dart';
+import 'package:licorice_nook_bar/licorice_nook_bar.dart';
+import 'package:licorice_nook_bar/folder_portal.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';

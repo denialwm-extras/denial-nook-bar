@@ -57,7 +57,7 @@ class PortalFolderPicker implements FolderPicker {
       final bus = client;
       // Connects first: what is listened to before that fails unseen.
       await bus.ping().timeout(const Duration(seconds: 5));
-      final token = 'denial_sidebar_${pid}_${_count++}';
+      final token = 'licorice_nook_bar_${pid}_${_count++}';
       final sender = bus.uniqueName.substring(1).replaceAll('.', '_');
       final paths = {'/org/freedesktop/portal/desktop/request/$sender/$token'};
       final early = <DBusSignal>[];

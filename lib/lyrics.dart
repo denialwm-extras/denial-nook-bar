@@ -381,7 +381,7 @@ class HttpLyricsTransport implements LyricsTransport {
     final request = await _client.getUrl(uri);
     request.headers.set(
       'User-Agent',
-      'DenialSidebar/0.0.0 (https://github.com/denialwm-extras/denial_sidebar)',
+      'LicoriceNookBar/0.0.0 (https://github.com/licorice-plugins/licorice_nook_bar)',
     );
     final response = await request.close();
     return LyricsResponse(

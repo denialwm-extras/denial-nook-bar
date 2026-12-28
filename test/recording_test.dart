@@ -11,12 +11,12 @@ import 'package:denial_flutter_sdk/applications.dart';
 import 'package:denial_flutter_sdk/models.dart';
 import 'package:denial_flutter_sdk/settings.dart';
 import 'package:denial_flutter_sdk/state.dart';
-import 'package:denial_sidebar/capture_controller.dart';
-import 'package:denial_sidebar/capture_files.dart';
-import 'package:denial_sidebar/capture_tools.dart';
-import 'package:denial_sidebar/options.dart';
-import 'package:denial_sidebar/recording_controller.dart';
-import 'package:denial_sidebar/state.dart';
+import 'package:licorice_nook_bar/capture_controller.dart';
+import 'package:licorice_nook_bar/capture_files.dart';
+import 'package:licorice_nook_bar/capture_tools.dart';
+import 'package:licorice_nook_bar/options.dart';
+import 'package:licorice_nook_bar/recording_controller.dart';
+import 'package:licorice_nook_bar/state.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 

@@ -5,8 +5,8 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:denial_sidebar/banner_media.dart';
-import 'package:denial_sidebar/banner_video.dart';
+import 'package:licorice_nook_bar/banner_media.dart';
+import 'package:licorice_nook_bar/banner_video.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 late Directory folder;

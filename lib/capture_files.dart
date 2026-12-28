@@ -142,7 +142,7 @@ Future<File> reserveTemporary(String folder, {bool create = false}) async {
     if (!await Directory(folder).exists()) {
       throw const CaptureException(CaptureProblem.folder);
     }
-    final file = File('$folder/.denial-sidebar-$pid-${_count++}.part');
+    final file = File('$folder/.licorice-nook-bar-$pid-${_count++}.part');
     return await file.create(exclusive: true);
   } on FileSystemException catch (e) {
     throw CaptureException(

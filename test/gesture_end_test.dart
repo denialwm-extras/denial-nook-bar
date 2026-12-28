@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-only
-import 'package:denial_sidebar/level_slider.dart';
-import 'package:denial_sidebar/state.dart';
+import 'package:licorice_nook_bar/level_slider.dart';
+import 'package:licorice_nook_bar/state.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';

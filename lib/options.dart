@@ -11,58 +11,58 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'banner_media.dart';
 
-const hideFullscreen = SwitchOption('denial_sidebar.hideFullscreen');
-const edgeOpens = SwitchOption('denial_sidebar.edgeOpens', initial: true);
-const onlineLyrics = SwitchOption('denial_sidebar.onlineLyrics');
-const avatar = TextOption('denial_sidebar.avatar');
-const banner = TextOption('denial_sidebar.banner');
-const bannerStyle = TextOption('denial_sidebar.bannerStyle');
+const hideFullscreen = SwitchOption('licorice_nook_bar.hideFullscreen');
+const edgeOpens = SwitchOption('licorice_nook_bar.edgeOpens', initial: true);
+const onlineLyrics = SwitchOption('licorice_nook_bar.onlineLyrics');
+const avatar = TextOption('licorice_nook_bar.avatar');
+const banner = TextOption('licorice_nook_bar.banner');
+const bannerStyle = TextOption('licorice_nook_bar.bannerStyle');
 
 /// Where the tabs of the banner picker start: pictures, wallpapers, videos.
 /// Empty for the usual folder.
 const bannerFolders = [
-  TextOption('denial_sidebar.bannerPicturesFolder'),
-  TextOption('denial_sidebar.bannerWallpapersFolder'),
-  TextOption('denial_sidebar.bannerVideosFolder'),
+  TextOption('licorice_nook_bar.bannerPicturesFolder'),
+  TextOption('licorice_nook_bar.bannerWallpapersFolder'),
+  TextOption('licorice_nook_bar.bannerVideosFolder'),
 ];
-const profileName = TextOption('denial_sidebar.name');
+const profileName = TextOption('licorice_nook_bar.name');
 
 /// Empty for the system's own folder.
-const screenshotFolder = TextOption('denial_sidebar.screenshotFolder');
+const screenshotFolder = TextOption('licorice_nook_bar.screenshotFolder');
 const screenshotArea = ChoiceOption(
-  'denial_sidebar.screenshotArea',
+  'licorice_nook_bar.screenshotArea',
   initial: 'full',
 );
 const screenshotNotice = SwitchOption(
-  'denial_sidebar.screenshotNotice',
+  'licorice_nook_bar.screenshotNotice',
   initial: true,
 );
 
 /// Empty for the system's own folder.
-const recordingFolder = TextOption('denial_sidebar.recordingFolder');
+const recordingFolder = TextOption('licorice_nook_bar.recordingFolder');
 const recordingArea = ChoiceOption(
-  'denial_sidebar.recordingArea',
+  'licorice_nook_bar.recordingArea',
   initial: 'full',
 );
 
 /// Where the recording control was dragged to and how large it is, for each
 /// monitor. Empty for its usual place and size.
 const recordingControlPlace = TextOption(
-  'denial_sidebar.recordingControlPlace',
+  'licorice_nook_bar.recordingControlPlace',
 );
 
 /// The name of a monitor, or empty for the one the sidebar is on.
-const recordingDisplay = TextOption('denial_sidebar.recordingDisplay');
+const recordingDisplay = TextOption('licorice_nook_bar.recordingDisplay');
 
 /// The sources are the recorder's own ids, or empty for the system's default.
-const recordSystem = SwitchOption('denial_sidebar.recordSystem');
-const recordSystemSource = TextOption('denial_sidebar.recordSystemSource');
-const recordMicrophone = SwitchOption('denial_sidebar.recordMicrophone');
+const recordSystem = SwitchOption('licorice_nook_bar.recordSystem');
+const recordSystemSource = TextOption('licorice_nook_bar.recordSystemSource');
+const recordMicrophone = SwitchOption('licorice_nook_bar.recordMicrophone');
 const recordMicrophoneSource = TextOption(
-  'denial_sidebar.recordMicrophoneSource',
+  'licorice_nook_bar.recordMicrophoneSource',
 );
 const recordPointer = SwitchOption(
-  'denial_sidebar.recordPointer',
+  'licorice_nook_bar.recordPointer',
   initial: true,
 );
 
@@ -70,7 +70,7 @@ const recordPointer = SwitchOption(
 /// the user picks a value, the panel follows the system. `initial` is only what
 /// Denial Settings shows until then, the default of the system's glass.
 const transparency = SliderOption(
-  'denial_sidebar.transparency',
+  'licorice_nook_bar.transparency',
   initial: 60,
   min: 0,
   max: 60,
@@ -84,7 +84,7 @@ double? ownTransparency(ShellSettings settings) =>
 
 /// A share of the blur that the system allows.
 const blur = SliderOption(
-  'denial_sidebar.blur',
+  'licorice_nook_bar.blur',
   initial: 100,
   min: 0,
   max: 100,

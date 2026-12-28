@@ -3,10 +3,10 @@
 import 'dart:ui' as ui;
 
 import 'package:denial_flutter_sdk/settings.dart';
-import 'package:denial_sidebar/denial_sidebar.dart';
-import 'package:denial_sidebar/lyrics_view.dart';
-import 'package:denial_sidebar/lyrics.dart';
-import 'package:denial_sidebar/media_section.dart';
+import 'package:licorice_nook_bar/licorice_nook_bar.dart';
+import 'package:licorice_nook_bar/lyrics_view.dart';
+import 'package:licorice_nook_bar/lyrics.dart';
+import 'package:licorice_nook_bar/media_section.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 

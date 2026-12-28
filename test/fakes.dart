@@ -9,11 +9,11 @@ import 'dart:io';
 import 'package:denial_flutter_sdk/models.dart';
 import 'package:denial_flutter_sdk/state.dart';
 import 'package:denial_flutter_sdk/system_services.dart';
-import 'package:denial_sidebar/capture_notice.dart';
-import 'package:denial_sidebar/capture_tools.dart';
-import 'package:denial_sidebar/folder_portal.dart';
-import 'package:denial_sidebar/recorder.dart';
-import 'package:denial_sidebar/state.dart';
+import 'package:licorice_nook_bar/capture_notice.dart';
+import 'package:licorice_nook_bar/capture_tools.dart';
+import 'package:licorice_nook_bar/folder_portal.dart';
+import 'package:licorice_nook_bar/recorder.dart';
+import 'package:licorice_nook_bar/state.dart';
 
 WifiNetwork wifi(
   String ssid, {

@@ -1,4 +1,4 @@
-# Features of Denial Nook Bar
+# Features of Nook Bar for Denial
 
 [Back to the README](../README.md)
 
@@ -38,8 +38,8 @@
 - With **Hide in fullscreen** on, it stays away while any window, on any monitor, is
   fullscreen.
 
-The actions for shortcuts are `denial_sidebar.toggle`, `denial_sidebar.open` and
-`denial_sidebar.close`.
+The actions for shortcuts are `licorice_nook_bar.toggle`, `licorice_nook_bar.open` and
+`licorice_nook_bar.close`.
 
 ### The dashboard edge
 
@@ -62,9 +62,9 @@ been on. Beside them, from left to right:
 5. Denial Settings;
 6. Power.
 
-Name and photo come from your Denial profile. Settings → Sidebar has **Your name** and
-**Avatar file** to replace them only here. Without a profile, your account name and an
-icon are shown.
+Name and photo come from your Denial profile. Settings → Nook Bar for Denial has **Your
+name** and **Avatar file** to replace them only here. Without a profile, your account
+name and an icon are shown.
 
 ## Banner
 

@@ -18,6 +18,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'controls.dart';
 import 'dashboard_hover.dart';
 import 'edge_strip.dart';
+import 'old_names.dart';
 import 'options.dart';
 import 'panel.dart';
 import 'panel_area.dart';
@@ -35,9 +36,9 @@ export 'state.dart';
 class SidebarSettings implements ShellSettingsPage {
   const SidebarSettings();
   @override
-  String get id => 'denial_sidebar.settings';
+  String get id => 'licorice_nook_bar.settings';
   @override
-  String title(BuildContext context) => 'Sidebar';
+  String title(BuildContext context) => 'Nook Bar for Denial';
   @override
   List<SettingsRow> rows(BuildContext context) => [
     SettingsRow(
@@ -84,9 +85,9 @@ class SidebarSettings implements ShellSettingsPage {
 class ToggleSidebar implements ShellAction {
   const ToggleSidebar();
   @override
-  String get id => 'denial_sidebar.toggle';
+  String get id => 'licorice_nook_bar.toggle';
   @override
-  String get provider => 'Sidebar';
+  String get provider => 'Nook Bar for Denial';
   @override
   String label(BuildContext context) => 'Toggle sidebar';
   @override
@@ -100,7 +101,7 @@ class ToggleSidebar implements ShellAction {
 class OpenSidebar extends ToggleSidebar {
   const OpenSidebar();
   @override
-  String get id => 'denial_sidebar.open';
+  String get id => 'licorice_nook_bar.open';
   @override
   String label(BuildContext context) => 'Open sidebar';
   @override
@@ -111,7 +112,7 @@ class OpenSidebar extends ToggleSidebar {
 class CloseSidebar extends ToggleSidebar {
   const CloseSidebar();
   @override
-  String get id => 'denial_sidebar.close';
+  String get id => 'licorice_nook_bar.close';
   @override
   String label(BuildContext context) => 'Close sidebar';
   @override
@@ -154,7 +155,7 @@ final _anyFullscreen = userAppWindowsProvider.select(
 class SidebarSurface implements ShellSurface {
   const SidebarSurface();
   @override
-  String get id => 'denial_sidebar.surface';
+  String get id => 'licorice_nook_bar.surface';
   @override
   ShellSurfaceLayer get layer => ShellSurfaceLayer.aboveWindows;
   @override
@@ -298,7 +299,7 @@ class _SidebarViewState extends ConsumerState<SidebarView> with _Surroundings {
 class SidebarEdgeSurface implements ShellSurface {
   const SidebarEdgeSurface();
   @override
-  String get id => 'denial_sidebar.edge';
+  String get id => 'licorice_nook_bar.edge';
   @override
   ShellSurfaceLayer get layer => ShellSurfaceLayer.aboveWindows;
   @override
@@ -322,6 +323,20 @@ class _SidebarEdgeViewState extends ConsumerState<SidebarEdgeView>
   @override
   ShellSurfaceContext get surface => widget.surface;
 
+  late final OldNames _oldNames;
+
+  @override
+  void initState() {
+    super.initState();
+    _oldNames = OldNames(ProviderScope.containerOf(context, listen: false));
+  }
+
+  @override
+  void dispose() {
+    _oldNames.close();
+    super.dispose();
+  }
+
   /// Every output runs this; the first one saves the original and the others
   /// then find it. Settings that are not loaded yet are never touched.
   void claimDashboardHover() {
@@ -331,6 +346,7 @@ class _SidebarEdgeViewState extends ConsumerState<SidebarEdgeView>
             ShellSettingsSyncPhase.ready) {
       return;
     }
+    _oldNames.copy();
     claimDashboardHoverOnce(
       ref.read(shellSettingsProvider),
       ref.read(shellSettingsProvider.notifier),
@@ -396,7 +412,7 @@ class _SidebarEdgeViewState extends ConsumerState<SidebarEdgeView>
 class RecordingSurface implements ShellSurface {
   const RecordingSurface();
   @override
-  String get id => 'denial_sidebar.recording';
+  String get id => 'licorice_nook_bar.recording';
   @override
   ShellSurfaceLayer get layer => ShellSurfaceLayer.aboveWindows;
   @override

@@ -9,12 +9,12 @@ import 'dart:io';
 import 'package:dbus/dbus.dart';
 import 'package:denial_flutter_sdk/state.dart';
 import 'package:denial_flutter_sdk/system_services.dart';
-import 'package:denial_sidebar/cable.dart';
-import 'package:denial_sidebar/controls.dart';
-import 'package:denial_sidebar/look.dart';
-import 'package:denial_sidebar/panel.dart';
-import 'package:denial_sidebar/quick_buttons.dart';
-import 'package:denial_sidebar/state.dart';
+import 'package:licorice_nook_bar/cable.dart';
+import 'package:licorice_nook_bar/controls.dart';
+import 'package:licorice_nook_bar/look.dart';
+import 'package:licorice_nook_bar/panel.dart';
+import 'package:licorice_nook_bar/quick_buttons.dart';
+import 'package:licorice_nook_bar/state.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
