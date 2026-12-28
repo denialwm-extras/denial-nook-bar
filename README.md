@@ -27,6 +27,13 @@ Sidebar preferences. Use `denial_sidebar` in commands, shortcuts and settings.
 
 These pictures are made by the tests, with invented names and content.
 
+<p align="center">
+  <img src="docs/screenshots/settings.png" width="70%" alt="The Sidebar settings page: left edge, fullscreen, online lyrics, transparency and blur">
+</p>
+
+This one is a real capture of the settings page in
+[Denial Desktop Settings](https://github.com/denialwm-extras/denial_desktop_settings).
+
 ## Contents
 
 - [Requirements](#requirements)
